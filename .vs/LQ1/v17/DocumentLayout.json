@@ -1,0 +1,183 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\EL-Manfy\\source\\repos\\LQ1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E1B8706C-1F95-4C85-B351-E16058039104}|LQ1\\LQ1.csproj|c:\\users\\el-manfy\\source\\repos\\lq1\\lq1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1B8706C-1F95-4C85-B351-E16058039104}|LQ1\\LQ1.csproj|solutionrelative:lq1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1B8706C-1F95-4C85-B351-E16058039104}|LQ1\\LQ1.csproj|c:\\users\\el-manfy\\source\\repos\\lq1\\lq1\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1B8706C-1F95-4C85-B351-E16058039104}|LQ1\\LQ1.csproj|solutionrelative:lq1\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1B8706C-1F95-4C85-B351-E16058039104}|LQ1\\LQ1.csproj|c:\\users\\el-manfy\\source\\repos\\lq1\\lq1\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1B8706C-1F95-4C85-B351-E16058039104}|LQ1\\LQ1.csproj|solutionrelative:lq1\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1B8706C-1F95-4C85-B351-E16058039104}|LQ1\\LQ1.csproj|c:\\users\\el-manfy\\source\\repos\\lq1\\lq1\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1B8706C-1F95-4C85-B351-E16058039104}|LQ1\\LQ1.csproj|solutionrelative:lq1\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1B8706C-1F95-4C85-B351-E16058039104}|LQ1\\LQ1.csproj|c:\\users\\el-manfy\\source\\repos\\lq1\\lq1\\stringextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1B8706C-1F95-4C85-B351-E16058039104}|LQ1\\LQ1.csproj|solutionrelative:lq1\\stringextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1B8706C-1F95-4C85-B351-E16058039104}|LQ1\\LQ1.csproj|c:\\users\\el-manfy\\source\\repos\\lq1\\lq1\\stringdecendingcomparer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1B8706C-1F95-4C85-B351-E16058039104}|LQ1\\LQ1.csproj|solutionrelative:lq1\\stringdecendingcomparer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1B8706C-1F95-4C85-B351-E16058039104}|LQ1\\LQ1.csproj|c:\\users\\el-manfy\\source\\repos\\lq1\\lq1\\stringcaseinsentiveequality.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1B8706C-1F95-4C85-B351-E16058039104}|LQ1\\LQ1.csproj|solutionrelative:lq1\\stringcaseinsentiveequality.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1B8706C-1F95-4C85-B351-E16058039104}|LQ1\\LQ1.csproj|c:\\users\\el-manfy\\source\\repos\\lq1\\lq1\\listgeneration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1B8706C-1F95-4C85-B351-E16058039104}|LQ1\\LQ1.csproj|solutionrelative:lq1\\listgeneration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1B8706C-1F95-4C85-B351-E16058039104}|LQ1\\LQ1.csproj|c:\\users\\el-manfy\\source\\repos\\lq1\\lq1\\listextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1B8706C-1F95-4C85-B351-E16058039104}|LQ1\\LQ1.csproj|solutionrelative:lq1\\listextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1B8706C-1F95-4C85-B351-E16058039104}|LQ1\\LQ1.csproj|c:\\users\\el-manfy\\source\\repos\\lq1\\lq1\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1B8706C-1F95-4C85-B351-E16058039104}|LQ1\\LQ1.csproj|solutionrelative:lq1\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\LQ1\\LQ1\\Product.cs",
+              "RelativeDocumentMoniker": "LQ1\\Product.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\LQ1\\LQ1\\Product.cs",
+              "RelativeToolTip": "LQ1\\Product.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T01:45:59.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\LQ1\\LQ1\\Order.cs",
+              "RelativeDocumentMoniker": "LQ1\\Order.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\LQ1\\LQ1\\Order.cs",
+              "RelativeToolTip": "LQ1\\Order.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T01:45:52.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\LQ1\\LQ1\\Customer.cs",
+              "RelativeDocumentMoniker": "LQ1\\Customer.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\LQ1\\LQ1\\Customer.cs",
+              "RelativeToolTip": "LQ1\\Customer.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA8wCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T01:45:40.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ListGeneration.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\LQ1\\LQ1\\ListGeneration.cs",
+              "RelativeDocumentMoniker": "LQ1\\ListGeneration.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\LQ1\\LQ1\\ListGeneration.cs",
+              "RelativeToolTip": "LQ1\\ListGeneration.cs",
+              "ViewState": "AgIAAJ8AAAAAAAAAAADwv68AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T01:44:45.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ListExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\LQ1\\LQ1\\ListExtensions.cs",
+              "RelativeDocumentMoniker": "LQ1\\ListExtensions.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\LQ1\\LQ1\\ListExtensions.cs",
+              "RelativeToolTip": "LQ1\\ListExtensions.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAswBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T00:25:55.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StringExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\LQ1\\LQ1\\StringExtensions.cs",
+              "RelativeDocumentMoniker": "LQ1\\StringExtensions.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\LQ1\\LQ1\\StringExtensions.cs",
+              "RelativeToolTip": "LQ1\\StringExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T00:19:08.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StringDecendingComparer.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\LQ1\\LQ1\\StringDecendingComparer.cs",
+              "RelativeDocumentMoniker": "LQ1\\StringDecendingComparer.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\LQ1\\LQ1\\StringDecendingComparer.cs",
+              "RelativeToolTip": "LQ1\\StringDecendingComparer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T21:02:56.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\LQ1\\LQ1\\Employee.cs",
+              "RelativeDocumentMoniker": "LQ1\\Employee.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\LQ1\\LQ1\\Employee.cs",
+              "RelativeToolTip": "LQ1\\Employee.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA/wCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T20:39:03.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StringCaseInsentiveEquality.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\LQ1\\LQ1\\StringCaseInsentiveEquality.cs",
+              "RelativeDocumentMoniker": "LQ1\\StringCaseInsentiveEquality.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\LQ1\\LQ1\\StringCaseInsentiveEquality.cs",
+              "RelativeToolTip": "LQ1\\StringCaseInsentiveEquality.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T20:34:46.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\LQ1\\LQ1\\Program.cs",
+              "RelativeDocumentMoniker": "LQ1\\Program.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\LQ1\\LQ1\\Program.cs",
+              "RelativeToolTip": "LQ1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoEAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T20:20:24.873Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
